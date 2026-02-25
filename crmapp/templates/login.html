@@ -1,0 +1,40 @@
+
+{% extends 'base.html' %}
+
+{% load static %}
+
+
+{% load crispy_forms_tags %}
+
+{% block content %}
+
+<body>
+    <div class="container bg-dark shadow-md p-5 form-layout">
+        <h1> LOGIN YOUR ACCOUNT </h1>
+        <form method="post">
+            
+            {% csrf_token %}
+            
+            <!--{{ form.as_p }}-->
+            <br>
+
+            {{form.username | as_crispy_field}}
+
+            <br>
+
+            {{form.password | as_crispy_field}}
+
+            <br>
+
+            {{form.captcha | as_crispy_field}}
+
+            <br>
+
+
+            <button type="submit" class="btn btn-primary w-100 btn-block p2">LOGIN <i class="fa fa-key" aria- aria-hidden="true"></i>
+            </button>
+        </form>
+    </div>
+</body>
+
+{% endblock %}

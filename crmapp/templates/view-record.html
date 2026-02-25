@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% load crispy_forms_tags %}
+
+{% block content %}
+<body>
+    <div class="card-body">
+        <i class="fa fa-user-circle-o" aria-hidden="true"></i>
+
+        <strong>
+            {{ record.first_name | upper }}
+            {{ record.last_name | upper }}
+        </strong>
+        <p> <strong> ID:</strong> {{ record.id }}</p>
+        <p> <strong> Phome Number: </strong> {{ record.phone_number }} </p>
+        <p> <strong> Email: </strong> {{ record.email }} </p>
+        <p> <strong> Address: </strong> {{ record.address }} </p>
+        <p> <strong> City: </strong> {{ record.city }} </p>
+        <p> <strong> Province: </strong> {{ record.province }} </p>
+        <p> <strong> country: </strong> {{ record.country }} </p>
+
+        <p> <strong> Creation Date: </strong> {{ record.created_on }} </p>
+    </div>
+
+    <br>
+
+    <a href="{% url 'dashboard' %}" class="btn btn-secondary"> Return <i class="fa fa-arrow-left" aria-hidden="true"></i></a>
+    
+    <a href="{% url 'update-record' %}" class="btn btn-info"> Update <i class="fa fa-arrow-plus" aria-hidden="true"></i></a>
+
+    <a href="{% url 'delete-record' %}" class="btn btn-denger"> Delete <i class="fa fa-arrow-square" aria-hidden="true"></i></a>
+
+</body>
+
+{% endblock %}
