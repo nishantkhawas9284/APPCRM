@@ -9,9 +9,13 @@
 {% block content %}
 
 <body>
-    <div class="container bg-dark shadow-md p-5 form-layout">
+    <div class="container bg-light shadow-md p-5 form-layout">
         <h1> LOGIN YOUR ACCOUNT </h1>
-        <form method="post">
+
+        <hr>
+        <br>
+
+        <form method="post" AUTOCOMPLETE="off">
             
             {% csrf_token %}
             
@@ -34,6 +38,12 @@
             <button type="submit" class="btn btn-primary w-100 btn-block p2">LOGIN <i class="fa fa-key" aria- aria-hidden="true"></i>
             </button>
         </form>
+        <br>
+
+        <div class="text-center">
+            <p>Don't have an Account</p> <a href="{% url 'register' %}">Register</a>
+        </div>
+
     </div>
 </body>
 

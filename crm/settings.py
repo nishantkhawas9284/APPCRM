@@ -91,7 +91,7 @@ DATABASES = {
         'USER': 'root',
         'PASSWORD': 'Nishant@007',      # your mysql password
         'HOST': '127.0.0.1',
-        'PORT': '3306',
+        'PORT': 3306,
     }
 }
 

@@ -13,6 +13,7 @@
             {{ record.first_name | upper }}
             {{ record.last_name | upper }}
         </strong>
+
         <p> <strong> ID:</strong> {{ record.id }}</p>
         <p> <strong> Phome Number: </strong> {{ record.phone_number }} </p>
         <p> <strong> Email: </strong> {{ record.email }} </p>
@@ -28,9 +29,9 @@
 
     <a href="{% url 'dashboard' %}" class="btn btn-secondary"> Return <i class="fa fa-arrow-left" aria-hidden="true"></i></a>
     
-    <a href="{% url 'update-record' %}" class="btn btn-info"> Update <i class="fa fa-arrow-plus" aria-hidden="true"></i></a>
+    <a href="{% url 'update-record' record.id %}" class="btn btn-info"> Update Record <i class="fa fa-arrow-plus" aria-hidden="true"></i></a>
 
-    <a href="{% url 'delete-record' %}" class="btn btn-denger"> Delete <i class="fa fa-arrow-square" aria-hidden="true"></i></a>
+    <a href="{% url 'delete-record' record.id %}" class="btn btn-denger"> Delete Record <i class="fa fa-arrow-square" aria-hidden="true"></i></a>
 
 </body>
 
